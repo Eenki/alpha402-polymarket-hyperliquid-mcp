@@ -1,0 +1,21 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      ALPHA402_API_KEY:
+        type: string
+        description: Optional Alpha402 Pro API Key (X4PRO-...) for unlimited calls. Leave empty to receive HTTP 402 payment instructions per call.
+      ALPHA402_BASE_URL:
+        type: string
+        default: "https://x402.tradeveil.xyz"
+        description: Alpha402 x402 API base URL.
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["mcp-server.mjs"],
+      env: {
+        ALPHA402_API_KEY: config.ALPHA402_API_KEY || "",
+        ALPHA402_BASE_URL: config.ALPHA402_BASE_URL || "https://x402.tradeveil.xyz"
+      }
+    })

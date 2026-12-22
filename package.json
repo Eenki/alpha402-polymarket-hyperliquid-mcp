@@ -1,0 +1,36 @@
+{
+  "name": "alpha402-polymarket-hyperliquid-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI scanner (polyhyper-scan), MCP Server & HTTP 402 (Base USDC) client for live Polymarket whale trades, smart-money scores, and Hyperliquid extreme funding-rate arbitrage.",
+  "type": "module",
+  "homepage": "https://x402.tradeveil.xyz/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eenki/alpha402-polymarket-hyperliquid-mcp.git"
+  },
+  "bin": {
+    "alpha402-mcp": "./mcp-server.mjs",
+    "polyhyper-scan": "./cli-scanner.mjs"
+  },
+  "scripts": {
+    "scan:funding": "node ./cli-scanner.mjs funding",
+    "scan:whales": "node ./cli-scanner.mjs whales",
+    "mcp": "node ./mcp-server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "polymarket",
+    "hyperliquid",
+    "base-usdc",
+    "whale-tracker",
+    "funding-rate-arbitrage",
+    "ai-agents",
+    "crypto"
+  ],
+  "license": "MIT"
+}
